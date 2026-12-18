@@ -15,18 +15,18 @@ export const ANCHOR_Z = 16;
 export const ANCHOR_Y = 8;
 
 export const PATH_FIELDS: FieldNode[] = [
-  { id: "tech", short: "Tech", ring: 0, slot: 0, color: "#7eafd6", emissive: "#2c679c" },
-  { id: "design", short: "Design", ring: 0, slot: 1, color: "#e4b894", emissive: "#8d4520" },
-  { id: "healthcare", short: "Health", ring: 0, slot: 2, color: "#9ec6e4", emissive: "#3d78a8" },
-  { id: "engineering", short: "Engineer", ring: 1, slot: 0, color: "#8eb8dc", emissive: "#2f6ea3" },
-  { id: "finance", short: "Finance", ring: 1, slot: 1, color: "#d7b496", emissive: "#8d4520" },
-  { id: "education", short: "Teach", ring: 1, slot: 2, color: "#c5d8ea", emissive: "#4d7ea6" },
-  { id: "trades", short: "Trades", ring: 1, slot: 3, color: "#e0c2a4", emissive: "#a15a32" },
-  { id: "construction", short: "Build", ring: 2, slot: 0, color: "#d9b08a", emissive: "#8d4520" },
-  { id: "business", short: "Business", ring: 2, slot: 1, color: "#b7cbe0", emissive: "#3e6f99" },
-  { id: "public-safety", short: "Safety", ring: 2, slot: 2, color: "#8aa9c8", emissive: "#2a5278" },
-  { id: "logistics", short: "Logistics", ring: 2, slot: 3, color: "#a9c3da", emissive: "#355e86" },
-  { id: "sales", short: "Sales", ring: 2, slot: 4, color: "#e7c3a2", emissive: "#8d4520" },
+  { id: "tech", short: "Tech", ring: 0, slot: 0, color: "#7eb6ff", emissive: "#1d4ed8" },
+  { id: "design", short: "Design", ring: 0, slot: 1, color: "#c4b5fd", emissive: "#6d28d9" },
+  { id: "healthcare", short: "Health", ring: 0, slot: 2, color: "#67e8f9", emissive: "#0e7490" },
+  { id: "engineering", short: "Engineer", ring: 1, slot: 0, color: "#93c5fd", emissive: "#1e40af" },
+  { id: "finance", short: "Finance", ring: 1, slot: 1, color: "#a5b4fc", emissive: "#3730a3" },
+  { id: "education", short: "Teach", ring: 1, slot: 2, color: "#bae6fd", emissive: "#0369a1" },
+  { id: "trades", short: "Trades", ring: 1, slot: 3, color: "#5eead4", emissive: "#0f766e" },
+  { id: "construction", short: "Build", ring: 2, slot: 0, color: "#818cf8", emissive: "#312e81" },
+  { id: "business", short: "Business", ring: 2, slot: 1, color: "#7dd3fc", emissive: "#075985" },
+  { id: "public-safety", short: "Safety", ring: 2, slot: 2, color: "#60a5fa", emissive: "#1e3a8a" },
+  { id: "logistics", short: "Logistics", ring: 2, slot: 3, color: "#99f6e4", emissive: "#115e59" },
+  { id: "sales", short: "Sales", ring: 2, slot: 4, color: "#d8b4fe", emissive: "#6b21a8" },
 ];
 
 export function ringRadius(ring: number): number {

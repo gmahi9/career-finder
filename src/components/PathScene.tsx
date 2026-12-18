@@ -67,11 +67,11 @@ export default function PathScene({ onReady }: { onReady: () => void }) {
     const tilt = new THREE.Group();
     scene.add(tilt);
 
-    const hemi = new THREE.HemisphereLight(0xd7e7f6, 0x1c2430, 1);
-    const ambient = new THREE.AmbientLight(0xf7f1e8, 0.38);
-    const key = new THREE.DirectionalLight(0xfffaf6, 1.5);
+    const hemi = new THREE.HemisphereLight(0xc7ddff, 0x0b1a33, 1);
+    const ambient = new THREE.AmbientLight(0xb9d4ff, 0.38);
+    const key = new THREE.DirectionalLight(0xe8f4ff, 1.5);
     key.position.set(4.4, 6.4, 3.2);
-    const fill = new THREE.PointLight(0xe7c4a4, 10, 16, 2);
+    const fill = new THREE.PointLight(0x5eead4, 10, 16, 2);
     fill.position.set(0.2, 0.5, 1.2);
     tilt.add(hemi, ambient, key, fill);
 
@@ -88,7 +88,7 @@ export default function PathScene({ onReady }: { onReady: () => void }) {
     tilt.add(new THREE.Points(
       stars,
       new THREE.PointsMaterial({
-        color: 0xfffaf6,
+        color: 0xe8f4ff,
         size: 0.032,
         transparent: true,
         opacity: 0.72,
@@ -100,8 +100,8 @@ export default function PathScene({ onReady }: { onReady: () => void }) {
     const core = new THREE.Mesh(
       new THREE.SphereGeometry(0.16, 24, 24),
       new THREE.MeshStandardMaterial({
-        color: 0xe8c6aa,
-        emissive: 0x8d4520,
+        color: 0x7dd3fc,
+        emissive: 0x1d4ed8,
         emissiveIntensity: 0.62,
         roughness: 0.32,
         metalness: 0.2,
@@ -109,7 +109,7 @@ export default function PathScene({ onReady }: { onReady: () => void }) {
     );
     const halo = new THREE.Mesh(
       new THREE.TorusGeometry(0.34, 0.007, 12, 56),
-      new THREE.MeshBasicMaterial({ color: 0xfffaf6, transparent: true, opacity: 0.42 }),
+      new THREE.MeshBasicMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.42 }),
     );
     halo.rotation.x = Math.PI / 2.35;
     tilt.add(core, halo);
@@ -119,7 +119,7 @@ export default function PathScene({ onReady }: { onReady: () => void }) {
       const curve = new THREE.EllipseCurve(0, 0, radius, radius * 0.62, 0, Math.PI * 2, false, 0);
       const points = curve.getPoints(96).map((point) => new THREE.Vector3(point.x, 0, point.y));
       const material = new THREE.LineBasicMaterial({
-        color: ring === 1 ? 0xe0b089 : 0xd7e6f4,
+        color: ring === 1 ? 0x5eead4 : 0xc7d7f5,
         transparent: true,
         opacity: ring === 0 ? 0.5 : 0.34,
       });
